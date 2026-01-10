@@ -1,12 +1,21 @@
+@font-face {
+    font-family: "Foxcroft NF";
+    src: url(".././fonts/Foxcroft-NF-Regular.ttf") format("truetype");
+}
+@font-face{
+    font-family: "Byngve LT Std";
+    src: url(".././fonts/Byngve-LT-W01.ttf") format("truetype");
+}
+
 * {
     box-sizing: border-box;
 }
 
 body{
     margin: 0;
-    font-family: "Inter", system-ui, Helvetica, sans-serif, Arial;
-    background: linear-gradient(180deg, #1f241f, #141814);
-    color: #e8e5d9;
+    font-family: "Byngve LT Std", system-ui, Helvetica, sans-serif, Arial;
+    background: radial-gradient(circle at top, #2b2113, #1a1712 70%);
+    color: #f2e7c9;
     min-height: 100vh;
 }
 
@@ -15,26 +24,27 @@ body{
     justify-content: space-between;
     align-items: center;
     padding: 22px 32px;
-    background-color: #2b332b;
-    border-bottom: 2px solid #4a5a46;
+    background: linear-gradient(190deg, #2b2113, #1f180e);
+    border-bottom: 2px solid #9b7430;
 }
 
 .header-title{
-    font-size: 1.7rem;
+    font-family: "Foxcroft NF", system-ui, sans-serif;
+    font-size: 2.2rem;
     font-weight: 700;
-    color: #f2efe4;
+    color: #d8b15c;
 }
 
 .header-text{
     margin-top: 4px;
-    font-size: 0.9rem;
-    color: #c9c4b4;
+    font-size: 1.2rem;
+    color: #e6d9b2;
 }
 
 .current-score, .best-score{
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 600;
-    color: #e8e5d9;
+    color: #f2e7c9;
 }
 
 .card-grid{
@@ -47,17 +57,17 @@ body{
 }
 
 .card{
-    background-color: #262b26;
-    border: 2px solid #4a5a46;
     border-radius: 14px;
     padding: 12px;
     cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.2s ease;
+    border: 2px solid #9b7430;
+    background: linear-gradient(145deg, #2b2113, #1f180e);
     aspect-ratio: 1/1;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .card:hover{
     transform: translateY(-4px);
-    background-color: #303730;
+    background: linear-gradient(145deg, #4e3c23, #2a2014);
 }
 
 .card img{
@@ -66,7 +76,7 @@ body{
     display: block;
     border-radius: 10px;
     object-fit: cover;
-    background-color: #141814;
+    background-color: #1a1712;
 }
 
 @media (max-width: 800px){
